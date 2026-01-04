@@ -1,0 +1,1 @@
+var cities=[true,false,true,false,true,false,true,false,true,false];

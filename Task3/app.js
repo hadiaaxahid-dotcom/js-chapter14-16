@@ -1,0 +1,1 @@
+var c_lang=["c++","html","css","javascript","python","java","ruby","go","php","swift","kotlin","typescript","c#","rust","scala","perl","haskell","lua","dart","r","objective-c","shell","sql","matlab","groovy","vb.net","assembly","fortran","cobol","f#","elixir","clojure","erlang","julia","powershell"];

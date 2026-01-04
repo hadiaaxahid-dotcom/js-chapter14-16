@@ -1,0 +1,23 @@
+var colors=["red","blue","green"];
+// document.write(colors);
+var color1=prompt("Enter the color to add at the beginning:");
+colors.unshift(color1);
+document.write(colors);
+var color2=prompt("Enter the color to add at the end:");
+colors.push(color2);
+document.write("<br>"+colors);
+var color3=prompt("Enter two colors to add at the beginning (comma separated):");
+colors.unshift(color3)
+document.write("<br>"+colors);
+colors.shift();
+document.write("<br>"+colors);
+colors.pop();
+document.write("<br>"+colors);
+var index=prompt("Enter the index to add a color:");
+var color4=prompt("Enter the color to add at index "+index+":");
+colors.splice(index,0,color4);
+document.write("<br>"+colors);
+var delIndex=prompt("Enter the index to delete color(s):");
+var delCount=prompt("Enter the number of colors to delete from index "+delIndex+":");
+colors.splice(delIndex,delCount);
+document.write("<br>"+colors);
